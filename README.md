@@ -176,3 +176,5 @@ We welcome contributions! Please see [CONTRIBUTING.md](./CONTRIBUTING.md) for gu
 ---
 
 Made with ️ by [AFFECTIVELY](https://affectively.ai)
+
+Last verified: 2026-12-08 · `https://img.shields.io/npm/v/@affectively/behavioral-taxonomy.svg` answered `200`.
